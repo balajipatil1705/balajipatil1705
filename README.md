@@ -20,7 +20,6 @@
 
 - 📧 Email: [balajipatil0517@gmail.com](mailto:balajipatil0517@gmail.com)
 - 💼 LinkedIn: [linkedin.com/in/balaji-patil17](https://www.linkedin.com/in/balaji-patil17/)
-- 📄 Resume: [View My Resume](https://drive.google.com/file/d/1Er9RbsM0UQXZFJkVervFhGRWBAgaLS6t/view?usp=drive_link)
 
 
 ---
